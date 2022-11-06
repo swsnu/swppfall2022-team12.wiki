@@ -5,10 +5,9 @@
 2. Design and Plan
 
 3. Live Demo
-* *MainPage
- MainPage
-  * ListPage
-  * PostPage
-  * 
+* Searching Courses
+* Creating New Course
+** Tmap API 
+* Backend
 
 4. Future Plans
