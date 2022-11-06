@@ -5,7 +5,7 @@
 2. Design and Plan
 
 3. Live Demo
-  * MainPage
+** MainPage
   * ListPage
   * PostPage
   * 
