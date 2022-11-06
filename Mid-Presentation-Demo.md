@@ -5,9 +5,9 @@
 2. Design and Plan
 
 3. Live Demo
-* * MainPage
-* * ListPage
-* * PostPage
-* * 
+  * MainPage
+  * ListPage
+  * PostPage
+  * 
 
 4. Future Plans
