@@ -7,4 +7,4 @@ Welcome to the swppfall2022-team12 wiki!
 ### Designing and Planning
 
 
-### [Mid Presentation Demo](Mid Presentation Demo)
+### [Mid Presentation Demo](https://github.com/swsnu/swppfall2022-team12/wiki/Mid-Presentation-Demo)
