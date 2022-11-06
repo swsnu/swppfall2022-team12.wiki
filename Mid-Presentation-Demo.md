@@ -7,7 +7,7 @@
 3. Live Demo
 * Searching Courses
 * Creating New Course
-** Tmap API 
+ * Tmap API 
 * Backend
 
 4. Future Plans
