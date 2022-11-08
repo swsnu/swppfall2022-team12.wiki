@@ -15,6 +15,6 @@
 
 4. Future Plans (0.5min)
 * User (Sign up/Sign in)
-* Review
+* Review (List up, Post)
 * Creating New Course
 * CSS
