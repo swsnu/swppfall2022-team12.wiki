@@ -14,7 +14,7 @@
 * Backend
 
 4. Future Plans (0.5min)
-* User (Sign up/Sign in)
+* User (Sign up/Sign in/Logout)
 * Review (List up, Post)
 * Creating New Course
 * CSS
